@@ -1,0 +1,21 @@
+{
+  "hashTable": [
+    {"bucket": 0, "books": []},
+    {"bucket": 1, "books": []},
+    {"bucket": 2, "books": [{"id": "B101", "title": "Introduction to Algorithms", "avail": true, "borrowedBy": "", "waitlist": "[Empty]"}]},
+    {"bucket": 3, "books": [{"id": "B102", "title": "Clean Code", "avail": true, "borrowedBy": "", "waitlist": "[Empty]"}]},
+    {"bucket": 4, "books": [{"id": "B103", "title": "Artificial Intelligence", "avail": true, "borrowedBy": "", "waitlist": "[Empty]"}]},
+    {"bucket": 5, "books": [{"id": "B104", "title": "Computer Networking", "avail": true, "borrowedBy": "", "waitlist": "[Empty]"}]},
+    {"bucket": 6, "books": [{"id": "B105", "title": "Operating System Concepts", "avail": true, "borrowedBy": "", "waitlist": "[Empty]"}]},
+    {"bucket": 7, "books": [{"id": "B106", "title": "Deep Learning", "avail": true, "borrowedBy": "", "waitlist": "[Empty]"}]},
+    {"bucket": 8, "books": [{"id": "B107", "title": "C++ Primer", "avail": true, "borrowedBy": "", "waitlist": "[Empty]"}]},
+    {"bucket": 9, "books": [{"id": "B108", "title": "Database System Concepts", "avail": true, "borrowedBy": "", "waitlist": "[Empty]"}]}
+  ],
+  "history": ["INIT: Seeded 8 core Computer Science & AI books into ULMS."],
+  "graph": {"nodes": ["Programming", "Data Structures", "Systems", "AI", "Databases", "Networks", "Deep Learning"], "edges": [{"from": "Programming", "to": "Data Structures"}, {"from": "Programming", "to": "Systems"}, {"from": "Data Structures", "to": "AI"}, {"from": "Data Structures", "to": "Databases"}, {"from": "Systems", "to": "Networks"}, {"from": "AI", "to": "Deep Learning"}]},
+  "huffman": [],
+  "compressionStats": {
+    "rawBytes": 224,
+    "binBytes": 147
+  }
+}

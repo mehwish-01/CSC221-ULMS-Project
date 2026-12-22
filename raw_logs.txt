@@ -1,0 +1,4 @@
+RETURN: 01-123456-001 returned [B109] Deep learning models
+BORROW: 01-123456-001 borrowed [B109] Deep learning models
+ADD: Book [B109] 'Deep learning models' added.
+INIT: Seeded 8 core Computer Science & AI books into ULMS.
