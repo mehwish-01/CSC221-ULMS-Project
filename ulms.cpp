@@ -11,9 +11,9 @@
 
 using namespace std;
 
-// ============================================================================
+
 // 1. CUSTOM FIFO QUEUE (Used for Book Waitlists & Graph BFS)
-// ============================================================================
+
 template <typename T>
 struct QNode {
     T data;
@@ -102,9 +102,9 @@ public:
     }
 };
 
-// ============================================================================
+
 // 2. BOOK STRUCT & HASH TABLE WITH CHAINING (O(1) Average Lookup)
-// ============================================================================
+
 struct Book {
     string id;
     string title;
@@ -228,9 +228,9 @@ public:
     }
 };
 
-// ============================================================================
+
 // 3. CUSTOM QUICKSORT (O(n log n)) & BINARY SEARCH BY TITLE / AUTHOR (O(log n))
-// ============================================================================
+
 int partitionBooks(vector<Book>& arr, int low, int high, int mode) {
     Book pivot = arr[high];
     int i = low - 1;
@@ -284,9 +284,9 @@ int binarySearchByAuthor(const vector<Book>& sortedArr, const string& targetAuth
     return -1;
 }
 
-// ============================================================================
+
 // 4. BORROWING HISTORY SINGLY LINKED LIST (O(1) Head Insertion)
-// ============================================================================
+
 struct HistoryNode {
     string logEntry;
     HistoryNode* next;
@@ -348,9 +348,9 @@ public:
     }
 };
 
-// ============================================================================
+
 // 5. CATEGORY PREREQUISITE GRAPH (Adjacency List + BFS & DFS)
-// ============================================================================
+
 class CategoryGraph {
 private:
     vector<string> categories;
@@ -453,9 +453,9 @@ public:
     }
 };
 
-// ============================================================================
+
 // 6. HUFFMAN COMPRESSION (Min-Heap + Prefix Tree + Bit-Level Binary Packing)
-// ============================================================================
+
 struct HuffNode {
     char ch;
     int freq;
@@ -603,9 +603,9 @@ public:
     }
 };
 
-// ============================================================================
+
 // 7. MAIN CONTROLLER & MENU
-// ============================================================================
+
 void seedSampleData(BookHashTable& catalog, CategoryGraph& graph, HistoryLinkedList& history) {
     catalog.insert(Book("B101", "Introduction to Algorithms", "Thomas Cormen", "Data Structures", 2022));
     catalog.insert(Book("B102", "Clean Code", "Robert Martin", "Software Engineering", 2008));
